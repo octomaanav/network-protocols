@@ -1,2 +1,14 @@
-# macOS
 .DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Build output
+*.o
+reliable-transport/sender_gbn
+reliable-transport/receiver_gbn
+reliable-transport/sender_sr
+reliable-transport/receiver_sr
+
+# Generated reports and traces
+routing-protocols/output/
